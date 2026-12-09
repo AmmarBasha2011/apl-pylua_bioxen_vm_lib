@@ -1,20 +1,20 @@
 {
-  "name": "pylua_bioxen_vm_lib",
-  "package": "pylua_bioxen_vm_lib",
-  "version": "1.0.0",
-  "title": "مكتبة pylua_bioxen_vm_lib — مكتبة pylua_bioxen_vm_lib للغة APL للغة APL",
-  "description": "مكتبة pylua_bioxen_vm_lib للغة APL. كلمات عربية للغة APL تلف حزمة pylua_bioxen_vm_lib.",
-  "entry": "pylua_bioxen_vm_lib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pylua_bioxen_vm_lib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pylua_bioxen_vm_lib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pylua_bioxen_vm_lib"
+ "name": "pylua_bioxen_vm_lib",
+ "package": "pylua_bioxen_vm_lib",
+ "version": "1.0.0",
+ "title": "مكتبة pylua_bioxen_vm_lib للغة APL",
+ "description": "مكتبة pylua_bioxen_vm_lib للغة APL. كلمات عربية للغة APL تلف حزمة pylua_bioxen_vm_lib.",
+ "entry": "pylua_bioxen_vm_lib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pylua_bioxen_vm_lib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pylua_bioxen_vm_lib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pylua_bioxen_vm_lib"
 }
