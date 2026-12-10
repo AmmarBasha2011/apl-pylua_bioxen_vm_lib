@@ -3,7 +3,7 @@
  "package": "pylua_bioxen_vm_lib",
  "version": "1.0.0",
  "title": "مكتبة pylua_bioxen_vm_lib للغة APL",
- "description": "مكتبة pylua_bioxen_vm_lib للغة APL. كلمات عربية للغة APL تلف حزمة pylua_bioxen_vm_lib.",
+ "description": "أجهزة Lua افتراضية معزولة بأسماء عربية: الإنشاء والجلسات والمدير.",
  "entry": "pylua_bioxen_vm_lib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
